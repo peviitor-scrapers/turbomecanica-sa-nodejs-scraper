@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.244 |
 | Website | [https://turbomecanica.ro](https://turbomecanica.ro) |
 | Careers | [https://turbomecanica.ro/en/careers/available-jobs/](https://turbomecanica.ro/en/careers/available-jobs/) |
-| Last Scraped | 2026-12-10 |
+| Last Scraped | 2026-12-11 |
 
-## Current Job Listings (5)
+## Current Job Listings (4)
 
-_Generated: 2026-12-10T21:37:58.630Z_
+_Generated: 2026-12-11T22:39:51.059Z_
 
 ### Administrator contract client
 
@@ -42,10 +42,4 @@ _Generated: 2026-12-10T21:37:58.630Z_
 - **URL:** [https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/](https://turbomecanica.ro/job/controlor-calitate-montaj-incercari/)
 - **Work Mode:** on-site
 - **Location:** Bucuresti
-- **Status:** scraped
-
-### SEF MODUL ÎN INDUSTRIA PRELUCRATOARE
-
-- **URL:** [https://mediere.anofm.ro/app/module/mediere/job/3464644](https://mediere.anofm.ro/app/module/mediere/job/3464644)
-- **Location:** România
 - **Status:** scraped
