@@ -10,11 +10,18 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 6, B-DUL IULIU MANIU, NR.244 |
 | Website | [https://turbomecanica.ro](https://turbomecanica.ro) |
 | Careers | [https://turbomecanica.ro/en/careers/available-jobs/](https://turbomecanica.ro/en/careers/available-jobs/) |
-| Last Scraped | 2026-12-28 |
+| Last Scraped | 2026-12-29 |
 
-## Current Job Listings (3)
+## Current Job Listings (4)
 
-_Generated: 2026-12-28T15:06:19.889Z_
+_Generated: 2026-12-29T14:13:20.140Z_
+
+### Administrator contract client
+
+- **URL:** [https://turbomecanica.ro/job/administrator-contract-client/](https://turbomecanica.ro/job/administrator-contract-client/)
+- **Work Mode:** on-site
+- **Location:** Bucuresti
+- **Status:** scraped
 
 ### Auditor intern - Inginer metalurg
 
